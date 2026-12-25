@@ -1,0 +1,152 @@
+# Names in the four sound drivers, which are programs of their own in CENT.DAT: DRIVER ADDRESS NAME [SIZE]
+# With a size it is a variable or a table (size of one element), without one a function.
+speaker 00f3 driver_call
+speaker 010e play
+speaker 0166 stop
+speaker 0174 turn_sound_on
+speaker 017c turn_sound_off
+speaker 018a tick
+speaker 0012 song_segment 2
+speaker 0014 note_counts 2
+speaker 00d4 played_channel 1
+speaker 00d5 note_shift 1
+speaker 00d6 note_on 1
+speaker 00d7 note 1
+speaker 00d8 note_count 2
+speaker 00da unused_word 2
+speaker 00dc song_position 2
+speaker 00de song_start 2
+speaker 00e0 event_kind 1
+speaker 00e1 event_channel 1
+speaker 00e2 ticks_to_wait 1
+speaker 00e3 event_ignored 1
+speaker 00e4 two_values 1
+speaker 00e5 song_playing 1
+speaker 00e8 sound_is_on 1
+speaker 00e9 actions 2
+adlib 03e8 driver_call
+adlib 0403 play
+adlib 0470 stop
+adlib 047b turn_sound_on
+adlib 0483 turn_sound_off
+adlib 04a9 tick
+adlib 073f set_pitch
+adlib 07a3 bend
+adlib 07fb set_instrument
+adlib 0903 write_register
+adlib 090b random_number
+adlib 0921 write_value
+adlib 0929 reset
+adlib 0012 song_segment 2
+adlib 0014 note_pitches 2
+adlib 00d6 reset_registers 1
+adlib 013b reset_values 1
+adlib 014d random_seed 2
+adlib 014f instrument_numbers 1
+adlib 0167 instruments 2
+adlib 034a wave_1 1
+adlib 0353 wave_2 1
+adlib 035c voice_channel 1
+adlib 0365 voice_on 1
+adlib 036e voice_note 1
+adlib 0377 voice_shift 1
+adlib 0380 drum_notes 1
+adlib 0389 drum_instruments 1
+adlib 0392 first_instruments 1
+adlib 039b voice_level 1
+adlib 03a4 voice_pitch_low 1
+adlib 03ad voice_pitch_high 1
+adlib 03b6 voice_age 2
+adlib 03c8 song_position 2
+adlib 03ca song_start 2
+adlib 03cc event_kind 1
+adlib 03cd event_channel 1
+adlib 03ce ticks_to_wait 1
+adlib 03cf event_ignored 1
+adlib 03d0 two_values 1
+adlib 03d1 song_playing 1
+adlib 03d2 key_down 1
+adlib 03d3 oldest_voice 2
+adlib 03d5 bend_value 2
+adlib 03d7 octave_bits 1
+adlib 03d8 unused_byte 1
+adlib 03dd sound_is_on 1
+adlib 03de actions 2
+roland 0094 driver_call
+roland 00af play
+roland 00fe stop
+roland 0109 turn_sound_on
+roland 0111 turn_sound_off
+roland 013d tick
+roland 028c random_number
+roland 02a2 send_command
+roland 02c1 reset
+roland 0315 send
+roland 0328 send_system_message
+roland 0364 wait_a_moment
+roland 0012 song_segment 2
+roland 0014 instrument_numbers 1
+roland 002b system_message 1
+roland 0044 message_start 1
+roland 0049 channel_used 1
+roland 0059 song_position 2
+roland 005b song_start 2
+roland 005d event_kind 1
+roland 005e event_channel 1
+roland 005f ticks_to_wait 1
+roland 0060 event_ignored 1
+roland 0061 two_values 1
+roland 0062 song_playing 1
+roland 0063 unused_byte_1 1
+roland 0068 sound_is_on 1
+roland 0069 unused_byte_2 1
+roland 006a moment 2
+roland 006c random_seed 2
+roland 008a actions 2
+tandy 021d driver_call
+tandy 0238 play
+tandy 02ac stop
+tandy 02c4 turn_sound_on
+tandy 02cc turn_sound_off
+tandy 02e8 tick
+tandy 05ba set_period_older
+tandy 05ce set_period
+tandy 05ec set_instrument
+tandy 0622 bend
+tandy 063d change_volume
+tandy 0012 song_segment 2
+tandy 0018 note_periods 2
+tandy 007e instrument_numbers 1
+tandy 0096 instruments 2
+tandy 019f voice_channel 1
+tandy 01a3 voice_shift 1
+tandy 01a7 voice_on 1
+tandy 01ab voice_note 1
+tandy 01af voice_volume_ticks 1
+tandy 01b3 voice_ticks_left 1
+tandy 01b7 voice_volume_changes 1
+tandy 01bb voice_first_volume 1
+tandy 01bf voice_volume 1
+tandy 01c3 voice_bent 1
+tandy 01c7 voice_volumes 2
+tandy 01cf voice_volume_position 2
+tandy 01d7 voice_vibrato_divisor 1
+tandy 01db voice_vibrato_position 2
+tandy 01e3 voice_vibrato 2
+tandy 01eb voice_period 2
+tandy 01f3 period_commands 1
+tandy 01f7 volume_commands 1
+tandy 01fb voice_age 2
+tandy 0203 song_position 2
+tandy 0205 song_start 2
+tandy 0207 event_kind 1
+tandy 0208 event_channel 1
+tandy 0209 ticks_to_wait 1
+tandy 020a event_ignored 1
+tandy 020b two_values 1
+tandy 020c song_playing 1
+tandy 020d unused_byte 1
+tandy 020e oldest_voice 2
+tandy 0210 bend_value 2
+tandy 0212 sound_is_on 1
+tandy 0213 actions 2

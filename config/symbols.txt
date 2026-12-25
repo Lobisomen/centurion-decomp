@@ -1,0 +1,226 @@
+# Names that functions.csv and variables.txt do not have: the C library, and what only the assembly code uses. See names.py.
+#
+# name                    kind  address  size
+_exit                     code  0:9c60
+_toupper                  code  0:9dfc
+_strcat                   code  0:9e1e
+_strcpy                   code  0:9e5e
+_stricmp                  code  0:9e90
+__dos_open                code  0:9ed2
+__dos_read                code  0:9eea
+__dos_write               code  0:9ef1
+_strncpy                  code  0:9f1a
+_lseek                    code  0:9f42
+__dos_close               code  0:9fbc
+__dos_findfirst           code  0:9fd1
+__dos_findnext            code  0:9fca
+_itoa                     code  0:a008
+_strchr                   code  0:a024
+_ltoa                     code  0:a04e
+_strlen                   code  0:a058
+_strtok                   code  0:a0d4
+_outp                     code  0:a166
+_calloc                   code  0:a174
+_malloc                   code  0:a1a4
+_strcmp                   code  0:a1b2
+_strset                   code  0:a208
+_strupr                   code  0:a22c
+
+bios_timer_handler        data  0086     4
+unpacked_to               data  008c     4
+packed_place              data  0090     2
+packed_in_buffer          data  0092     2
+packed_file               data  0094     2
+packed_left               data  0096     2
+dos_error_segment         data  0098     2
+dos_error_offset          data  009a     2
+bios_keyboard_handler     data  009e     4
+sound_driver              data  00c4     4
+file_buffer               data  ac60     1024
+unpacked_window           data  b060     4096
+
+# Records: src/asm/graphics.inc has the same fields.
+draw_target               data  c0d0     18
+draw_target.rows          data  c0d0     2
+draw_target.pixels        data  c0d2     2
+draw_target.pixels_at     data  c0d4     2
+draw_target.across        data  c0d6     2
+draw_target.down          data  c0d8     2
+draw_target.clip_left     data  c0da     2
+draw_target.clip_top      data  c0dc     2
+draw_target.clip_right    data  c0de     2
+draw_target.clip_bottom   data  c0e0     2
+visible_screen            data  9ab6     18
+visible_screen.rows       data  9ab6     2
+font                      data  9b56     10
+font.letter_widths        data  9b56     2
+font.letter_tops          data  9b58     2
+font.letter_pixels        data  9b5a     2
+font.letter_height        data  9b5c     1
+font.line_space           data  9b5d     1
+font.letter_space         data  9b5e     1
+font.letter_wide          data  9b5f     1
+
+# Graphics: the display is DISPLAY_... of c/game.h, so tables have an entry for every second number.
+graphics_display          data  9b26     2
+clipping                  data  9b24     2
+fill_left_mask            data  9ac8     1
+fill_right_mask           data  9ac9     1
+fill_first_byte           data  9aca     2
+fill_bytes                data  9acc     2
+fill_rows_left            data  9ace     2
+fill_by_display           data  9ad0     8
+kind_of_card              data  9ada     13
+tandy_pages_at            data  9af0     2
+memory_kilobytes          data  9af2     2
+tandy_memory              data  9af4     4
+tandy_more_pages          data  9af8     1
+pixel_masks               data  9afc     8
+tandy_two_pixels          data  9b04     16
+pixel_by_display          data  9b14     8
+color_by_display          data  9b1c     8
+row_bytes_by_display      data  9b28     8
+rows_by_display           data  9b30     8
+grab_by_display           data  9b38     8
+put_by_display            data  9b40     8
+letter_sprite             data  9b48     14
+letter_by_display         data  9b60     8
+letter_rows_left          data  9b68     1
+right_masks               data  9b6c     8
+left_masks                data  9b74     8
+sprite_by_display         data  9b7d     8
+line_step_both            data  9c86     2
+line_step_one             data  9c88     2
+line_row_bytes            data  9c8a     2
+line_by_display           data  9c8c     8
+copy_by_display           data  9c94     8
+walk_visit                data  a088     2
+walk_step_one             data  a08a     2
+walk_step_both            data  a08c     2
+circle_visit              data  a08e     2
+circle_points_x           data  a090     16
+circle_points_y           data  a0a0     16
+circle_middle             data  a0b0     4
+
+circle_filled             code  0:98b2   24
+circle_outline            code  0:98ca   30
+circle_eighths            code  0:9906
+circle_eight_points       code  0:996a
+circle_lines              code  0:9a31
+
+own_segment               data  c0c8     2
+
+# Nothing in the game calls these.
+video_mode_use            code  0:84d9
+large_block_resize        code  0:869f
+palette_color_set         code  0:9712
+palette_registers_set     code  0:973f
+palette_registers_show    code  0:9757
+video_mode_mcga_keep      code  0:97c0
+
+# The immediate number in these three instructions is changed by the program itself: how many bytes to skip.
+
+mark_by_display           data  8bb0     8
+mark_lowest_rows          data  8bb8     32
+text_print                code  0:9a8e
+backgrounds               data  c09e     40
+cursor_background         data  a692     8
+hidden_screen             data  c1da     18
+ceremony_picture          data  c356     14
+sound_slots               data  a6b0     16
+battle_pictures           data  727e     70
+battle_place              data  56fe     4
+
+heading_steps_x           data  987a     32
+heading_steps_y           data  989a     32
+sound_driver_at           data  00c6     2
+_free                     code  0:a1a0
+_ultoa                    code  0:a1a8
+saved_parts               data  5bde     100
+disk_name                 data  5c4e     3
+escape_flags              data  9926     2
+outwards_after            data  9928     2
+outwards_before           data  992a     2
+near_steps                data  74bc     24
+hidden_village_text       data  57bc     2
+_toupper                  code  0:9e08
+__dos_findfirst           code  0:9fd5
+__aNlmul                  code  0:9d30
+invasion_words            data  3d7a     22
+roman_ones                data  4f5a     20
+roman_tens                data  4f6e     20
+roman_hundreds            data  4f82     20
+save_disk_text            data  5c4a     2
+program_disk_text         data  5c4c     2
+save_name                 data  5b12     6
+wreck_offsets             data  83e4     6
+fill_places               data  a69a     2
+arrow_bits                data  00a6     11  # the bit in arrows_held for each key from Home to PgDn
+spare_rect                data  9ae8     8   # rect_intersect writes here if nobody wants the result
+turn_rows                 data  740a     16
+turn_columns              data  741a     16
+rebellion_words           data  01b4     12
+rebels_words              data  01c0     6
+revolt_words              data  01c6     6
+horizon_file              data  58ce     11
+land_file                 data  58c2     11
+choose_slot_text          data  5b18     23
+game_description_text     data  5b30     25
+choose_game_text          data  5b4a     24
+ceremony_ground           data  840e     4
+boarding_words            data  96c4     16
+sky_file                  data  58da     10
+fight_level_title         data  a64c     40
+story_quote               data  3e72     2
+story_rest                data  3e74     8
+talk_file                 data  4ee4     10
+leader_file               data  4eee     12
+archive_key               data  6444     6
+battle_action_after       data  724c     5
+formation_chances         data  77f0     120
+oar_first_frame           data  93e6     16
+__dos_creat               code  0:a1e5
+ship_type_items           data  116a     48
+background_memory         data  c0c6     2
+event_words               data  0f3c     12
+rebel_words               data  4ecc     8
+battle_report_words       data  7ad4     50
+training_price            data  7c7e     2
+race_too_dear_text        data  880a     2
+race_leave_text           data  8814     2
+race_not_finished_text    data  8816     2
+driver_bribed_text        data  881e     2
+physician_text            data  8820     2
+gods_text                 data  8822     2
+only_once_text            data  8824     2
+report_words              data  9396     16
+shape_places              data  970a     10
+shape_sizes               data  9714     5
+heading_circles           data  98e2     16
+type_circles              data  98f2     3
+driver_speed              data  aabe     4
+epilogue_text             data  8cce     2
+sinking_file              data  9950     2
+sprite_count              data  c0ce     2
+plane_sizes               data  c0ca     2
+plane_block_size          data  c0cc     2
+games_too_dear_text       data  15d8     2
+games_held_text           data  15da     2
+graphics_by_display       data  9aac     4
+display_option_kinds      data  630e     10
+sound_option_drivers      data  6328     8
+panel_file_name           data  636c     6
+sprite_places             data  6350     28
+pointer_sprite            data  c0e2     2
+arena_corner              data  7bc8     4
+flood_memory_reserve      code  0:22ca
+flood_memory_free         code  0:22e0
+__aNldiv                  code  0:9d62
+__aNulmul                 code  0:9d30
+__aNuldiv                 code  0:a074
+normal_font               data  a05c     1
+small_font                data  a3b4     1
+no_data_memory_text       data  0220     16
+no_dos_memory_text        data  0230     15
+legion_list_text          data  1d58     18
+legion_too_dear_text      data  1d6a     52

@@ -1,0 +1,519 @@
+id,name,source,tool
+0:0000,timer_interrupt,src/asm/timer.asm,MASM 5.1
+0:0062,timer_install,src/asm/timer.asm,MASM 5.1
+0:00ab,timer_restore,src/asm/timer.asm,MASM 5.1
+0:00d7,timer_start,src/asm/timer.asm,MASM 5.1
+0:00f8,timer0_start,src/asm/timer.asm,MASM 5.1
+0:00ff,timer_start_all,src/asm/timer.asm,MASM 5.1
+0:011f,timer0_wait,src/asm/timer.asm,MASM 5.1
+0:0143,pause_wait,src/asm/timer.asm,MASM 5.1
+0:0183,timer_elapsed,src/asm/timer.asm,MASM 5.1
+0:01ae,timer0_elapsed,src/asm/timer.asm,MASM 5.1
+0:01b6,color_set,src/asm/colors.asm,MASM 5.1
+0:01dc,lzss_unpack,src/asm/lzss.asm,MASM 5.1
+0:028a,packed_next,src/asm/lzss.asm,MASM 5.1
+0:02a2,packed_read,src/asm/lzss.asm,MASM 5.1
+0:02e7,unpacked_add,src/asm/lzss.asm,MASM 5.1
+0:0302,disk_errors_install,src/asm/disk.asm,MASM 5.1
+0:0322,disk_errors_restore,src/asm/disk.asm,MASM 5.1
+0:0335,disk_error_interrupt,src/asm/disk.asm,MASM 5.1
+0:0363,drive_select,src/asm/disk.asm,MASM 5.1
+0:0373,drive_current,src/asm/disk.asm,MASM 5.1
+0:037a,floppy_drives_count,src/asm/disk.asm,MASM 5.1
+0:0388,ega_screen_show,src/asm/egashow.asm,MASM 5.1
+0:03aa,key_poll,src/asm/egashow.asm,MASM 5.1
+0:03d3,keyboard_install,src/asm/keyboard.asm,MASM 5.1
+0:03f1,keyboard_restore,src/asm/keyboard.asm,MASM 5.1
+0:03ff,keyboard_interrupt,src/asm/keyboard.asm,MASM 5.1
+0:0494,screen_copy,src/asm/helpers.asm,MASM 5.1
+0:04b8,text_table_copy,src/asm/helpers.asm,MASM 5.1
+0:04ed,keys_clear,src/asm/helpers.asm,MASM 5.1
+0:04fa,add_capped,src/asm/helpers.asm,MASM 5.1
+0:050f,subtract_floored,src/asm/helpers.asm,MASM 5.1
+0:0524,draw_square,src/asm/helpers.asm,MASM 5.1
+0:054a,same_sign,src/asm/helpers.asm,MASM 5.1
+0:055c,adlib_detect,src/asm/adlibfnd.asm,MASM 5.1
+0:0590,reset_timers,src/asm/adlibfnd.asm,MASM 5.1
+0:059d,write_register,src/asm/adlibfnd.asm,MASM 5.1
+0:05a8,write_and_wait,src/asm/adlibfnd.asm,MASM 5.1
+0:05b0,circle_contains,src/asm/adlibfnd.asm,MASM 5.1
+0:05ed,circles_touch,src/asm/circles.asm,MASM 5.1
+0:0632,mouse_reset,src/asm/mouse.asm,MASM 5.1
+0:0644,mouse_poll,src/asm/mouse.asm,MASM 5.1
+0:066a,mouse_move_to,src/asm/mouse.asm,MASM 5.1
+0:0692,mouse_poll_presses,src/asm/mouse.asm,MASM 5.1
+0:06b3,mouse_poll_releases,src/asm/mouse.asm,MASM 5.1
+0:06d4,read_clicks,src/asm/mouse.asm,MASM 5.1
+0:06e4,mouse_limit_x,src/asm/mouse.asm,MASM 5.1
+0:0709,mouse_limit_y,src/asm/mouse.asm,MASM 5.1
+0:072e,sound_start,src/asm/mouse.asm,MASM 5.1
+0:074b,sound_silence,src/asm/soundcal.asm,MASM 5.1
+0:075a,clock_read,src/asm/random.asm,MASM 5.1
+0:076b,random_below,src/asm/random.asm,MASM 5.1
+0:079e,game_run,src/c/turn.c,6.0
+0:09ba,turn_end,src/c/turn.c,6.0
+0:0d13,province_check_rebellion,src/c/turn.c,6.0
+0:0ee6,game_quit,src/c/turn.c,6.0
+0:0f0a,archive_load_to,src/c/archive.c,6.0
+0:0f79,archive_open,src/c/archive.c,6.0
+0:1170,archive_read_size,src/c/archive.c,6.0
+0:11a7,archive_close,src/c/archive.c,6.0
+0:11c2,archive_load,src/c/archive.c,6.0
+0:1271,picture_load,src/c/archive.c,6.0
+0:13a6,background_load,src/c/archive.c,6.0
+0:13f6,read_background,src/c/archive.c,6.0
+0:1639,sprites_load,src/c/archive.c,6.0
+0:16f9,sprites_count,src/c/archive.c,6.0
+0:17b2,load_pixels,src/c/archive.c,6.0
+0:18c0,archive_seek,src/c/archive.c,6.0
+0:1930,archive_find,src/c/archive.c,6.0
+0:198d,archive_item_free,src/c/archive.c,6.0
+0:199e,sprites_free,src/c/archive.c,6.0
+0:19ba,difficulty_tune,src/c/gamemenu.c,6.0
+0:1a5c,difficulty_levels_draw,src/c/gamemenu.c,6.0
+0:1a89,game_menu_choose,src/c/gamemenu.c,6.0
+0:1be4,cursor_move,src/c/cursor.c,6.0
+0:1c7d,cursor_reserve_background,src/c/cursor.c,6.0
+0:1ccc,cursor_show,src/c/cursor.c,6.0
+0:1d17,cursor_hide,src/c/cursor.c,6.0
+0:1d53,cursor_push,src/c/cursor.c,6.0
+0:1d88,cursor_pop,src/c/cursor.c,6.0
+0:1df3,cursor_set_shape,src/c/cursor.c,6.0
+0:1e00,drives_detect,src/c/events.c,6.0
+0:1e1f,program_disk_wait,src/c/events.c,6.0
+0:1e96,event_happen,src/c/events.c,6.0
+0:21a2,games_ask,src/c/events.c,6.0
+0:22ca,flood_memory_reserve,src/c/flood.c,6.0
+0:22e0,flood_memory_free,src/c/flood.c,6.0
+0:22e8,flood_fill,src/c/flood.c,6.0
+0:2456,fleet_build,src/c/fleetbuy.c,6.0
+0:2685,foreign_fleet_off_coast,src/c/fleetbuy.c,6.0
+0:26ce,fleet_order_ships,src/c/fleetbuy.c,6.0
+0:2850,fleet_panel_draw,src/c/fleetbuy.c,6.0
+0:28fe,fleet_panel_choose,src/c/fleetbuy.c,6.0
+0:2981,fleet_panel_key,src/c/fleetbuy.c,6.0
+0:2a05,province_sea_zone,src/c/fleetbuy.c,6.0
+0:2a30,fleet_ships_draw,src/c/fleetbuy.c,6.0
+0:2af6,map_draw_fleets,src/c/fleets.c,6.0
+0:2b3e,fleet_sail,src/c/fleets.c,6.0
+0:2c6d,fleet_choose,src/c/fleets.c,6.0
+0:2d5e,fleets_in_zone,src/c/fleets.c,6.0
+0:2db0,fleet_list_draw,src/c/fleets.c,6.0
+0:2e94,fleet_draw_row,src/c/fleets.c,6.0
+0:2f58,fleet_box_draw,src/c/fleets.c,6.0
+0:2fd4,fleet_list_show,src/c/fleets.c,6.0
+0:30e4,draw_panel,src/c/panel.c,6.0
+0:3132,draw_box,src/c/panel.c,6.0
+0:3231,draw_frame,src/c/panel.c,6.0
+0:32e0,draw_shadow,src/c/panel.c,6.0
+0:3340,province_games_choose,src/c/games.c,6.0
+0:3455,rome_games_choose,src/c/games.c,6.0
+0:3510,player_status_draw,src/c/status.c,6.0
+0:3588,key_wait,src/c/status.c,6.0
+0:3599,click_wait,src/c/status.c,6.0
+0:35d9,click_end,src/c/status.c,6.0
+0:35f7,confirm_wait,src/c/status.c,6.0
+0:3601,key_poll_as_mouse,src/c/status.c,6.0
+0:36eb,text_edit,src/c/status.c,6.0
+0:3828,legion_march,src/c/legions.c,6.0
+0:3a30,legion_fit_aboard,src/c/legions.c,6.0
+0:3ae2,legion_embark,src/c/legions.c,6.0
+0:3bad,legion_choose,src/c/legions.c,6.0
+0:3cae,legion_list_draw,src/c/legions.c,6.0
+0:3db5,legion_draw_row,src/c/legions.c,6.0
+0:3ea1,legion_box_draw,src/c/legions.c,6.0
+0:3f21,force_list_close,src/c/legions.c,6.0
+0:3f42,legions_in_province,src/c/legions.c,6.0
+0:3f95,legion_upgrade,src/c/legions.c,6.0
+0:4063,legion_orders_give,src/c/legions.c,6.0
+0:4238,map_draw_legions,src/c/legions.c,6.0
+0:427e,legion_list_show,src/c/legions.c,6.0
+0:4390,legion_raise,src/c/legions.c,6.0
+0:44e3,player_talents_draw,src/c/legions.c,6.0
+0:450e,province_manpower_draw,src/c/legions.c,6.0
+0:4539,legion_reinforce,src/c/legions.c,6.0
+0:470e,legion_orders_draw,src/c/legions.c,6.0
+0:4731,legion_appoint_commander,src/c/legions.c,6.0
+0:4814,legion_destroy,src/c/legions.c,6.0
+0:4872,palace_play,src/c/palace.c,6.0
+0:490f,palace_move_guard,src/c/palace.c,6.0
+0:496a,map_show,src/c/palace.c,6.0
+0:4a44,map_draw_year,src/c/palace.c,6.0
+0:4ac6,map_draw_end_turn,src/c/palace.c,6.0
+0:4afa,invaders_fight_at_sea,src/c/invasion.c,6.0
+0:4b5f,invaders_fight_on_land,src/c/invasion.c,6.0
+0:4bcc,invasion_announce,src/c/invasion.c,6.0
+0:4c44,foreign_forces_act,src/c/invasion.c,6.0
+0:4dd5,great_nation_invade,src/c/invasion.c,6.0
+0:4e4d,invader_create_random,src/c/invasion.c,6.0
+0:4ee1,invader_create,src/c/invasion.c,6.0
+0:4f47,invader_advance,src/c/invasion.c,6.0
+0:5264,fleet_retreat,src/c/invasion.c,6.0
+0:5344,invader_embark,src/c/invasion.c,6.0
+0:53e1,map_draw_invaders,src/c/invasion.c,6.0
+0:541d,fleets_disband_foreign,src/c/invasion.c,6.0
+0:5444,fleets_rebuild_foreign,src/c/invasion.c,6.0
+0:54ec,menu_choose,src/c/invasion.c,6.0
+0:554f,menu_item_at,src/c/invasion.c,6.0
+0:55b7,menu_item_for_key,src/c/invasion.c,6.0
+0:560e,menu_enable,src/c/invasion.c,6.0
+0:5623,menu_disable,src/c/invasion.c,6.0
+0:5638,menu_draw,src/c/invasion.c,6.0
+0:56da,menu_draw_handles,src/c/invasion.c,6.0
+0:581b,menu_erase_handles,src/c/invasion.c,6.0
+0:587f,menu_draw_item,src/c/invasion.c,6.0
+0:5925,menu_choose_by_key,src/c/invasion.c,6.0
+0:59f8,message_show,src/c/invasion.c,6.0
+0:5abe,message_show_about,src/c/invasion.c,6.0
+0:5ae6,story_skip_lines,src/c/invasion.c,6.0
+0:5b08,story_print,src/c/invasion.c,6.0
+0:5c44,question_ask,src/c/invasion.c,6.0
+0:5d44,sound_stop,src/c/sound.c,6.0
+0:5d4d,sound_play,src/c/sound.c,6.0
+0:5d97,sound_load,src/c/sound.c,6.0
+0:5e3e,sound_free,src/c/sound.c,6.0
+0:5eaa,sound_driver_load,src/c/sound.c,6.0
+0:5ed9,load_file,src/c/sound.c,6.0
+0:5fa6,talks_hold,src/c/talks.c,6.0
+0:6525,text_pick_variant,src/c/talks.c,6.0
+0:656f,palace_lightning,src/c/talks.c,6.0
+0:6594,talks_show,src/c/talks.c,6.0
+0:675c,roman_numeral,src/c/screen.c,6.0
+0:67da,screen_save_scene,src/c/screen.c,6.0
+0:6808,draw_to_hidden_screen,src/c/screen.c,6.0
+0:6833,draw_to_visible_screen,src/c/screen.c,6.0
+0:685b,screen_flip_end,src/c/screen.c,6.0
+0:68ab,screen_flip,src/c/screen.c,6.0
+0:693f,screen_save_area,src/c/screen.c,6.0
+0:6997,screen_show_area,src/c/screen.c,6.0
+0:69f0,province_list_show,src/c/province.c,6.0
+0:6bc6,province_draw_row,src/c/province.c,6.0
+0:6c4a,province_mood,src/c/province.c,6.0
+0:6c8b,map_area_at,src/c/province.c,6.0
+0:6cdc,province_orders_give,src/c/province.c,6.0
+0:6f30,province_status_draw,src/c/province.c,6.0
+0:70ae,landscape_show,src/c/province.c,6.0
+0:70de,landscape_draw,src/c/province.c,6.0
+0:71df,view_draw_edge,src/c/province.c,6.0
+0:722f,foreign_area_show,src/c/province.c,6.0
+0:7302,rank_update,src/c/province.c,6.0
+0:7354,prestige_change,src/c/province.c,6.0
+0:738a,rome_orders_give,src/c/rome.c,6.0
+0:7435,rome_draw,src/c/rome.c,6.0
+0:7488,heap_reserve,src/c/heap.c,6.0
+0:74ac,heap_reserve_cleared,src/c/heap.c,6.0
+0:74db,heap_free,src/c/heap.c,6.0
+0:74fa,show_failure,src/c/heap.c,6.0
+0:7552,game_start_over,src/c/save.c,6.0
+0:75c7,save_gather,src/c/save.c,6.0
+0:760c,save_scatter,src/c/save.c,6.0
+0:7651,game_save,src/c/save.c,6.0
+0:76e6,game_load,src/c/save.c,6.0
+0:775b,save_file_load,src/c/save.c,6.0
+0:77a8,save_slot_choose,src/c/save.c,6.0
+0:7876,save_edit_description,src/c/save.c,6.0
+0:7914,save_game_choose,src/c/save.c,6.0
+0:79ba,save_files_find,src/c/save.c,6.0
+0:7a78,save_slots_describe,src/c/save.c,6.0
+0:7b42,disk_message_show,src/c/save.c,6.0
+0:7b7a,scout_report_show,src/c/scout.c,6.0
+0:7cdd,story_wait,src/c/scout.c,6.0
+0:7d0c,tribute_choose,src/c/tribute.c,6.0
+0:7d6e,tribute_policy_choose,src/c/tribute.c,6.0
+0:7dd6,graphics_start,src/c/startgfx.c,6.0
+0:7ea0,draw_filled,src/asm/fill.asm,MASM 5.1
+0:7ef6,draw_horizontal,src/asm/fill.asm,MASM 5.1
+0:7f5e,end of draw_filled,src/asm/fill.asm,MASM 5.1
+0:8102,display_detect,src/asm/fill.asm,MASM 5.1
+0:81a8,rect_intersect,src/asm/fill.asm,MASM 5.1
+0:8216,rect_union,src/asm/fill.asm,MASM 5.1
+0:8264,rect_contains,src/asm/fill.asm,MASM 5.1
+0:8294,tandy_pages_reserve,src/asm/fill.asm,MASM 5.1
+0:830a,draw_pixel,src/asm/pixel.asm,MASM 5.1
+0:83e9,pixel_color,src/asm/pixel.asm,MASM 5.1
+0:840f,VGA part of pixel_color,src/asm/pixel.asm,MASM 5.1
+0:8466,show_visible_screen,src/asm/pixel.asm,MASM 5.1
+0:8488,fill_rows,src/asm/pixel.asm,MASM 5.1
+0:84c9,text_mode_show,src/asm/pixel.asm,MASM 5.1
+0:84d0,video_mode_current,src/asm/pixel.asm,MASM 5.1
+0:84d9,video_mode_use,src/asm/pixel.asm,MASM 5.1
+0:84e7,retrace_wait,src/asm/pixel.asm,MASM 5.1
+0:84f8,picture_to_planes,src/asm/picture.asm,MASM 5.1
+0:85fe,sprite_remap_colors,src/asm/picture.asm,MASM 5.1
+0:865e,largest_block,src/asm/picture.asm,MASM 5.1
+0:866a,large_block_reserve,src/asm/picture.asm,MASM 5.1
+0:869f,large_block_resize,src/asm/picture.asm,MASM 5.1
+0:86b8,large_block_free,src/asm/picture.asm,MASM 5.1
+0:86cc,picture_free,src/asm/picture.asm,MASM 5.1
+0:86de,surface_grab,src/asm/picture.asm,MASM 5.1
+0:8720,surface_grab,src/asm/picture.asm,MASM 5.1
+0:87bc,surface_draw,src/asm/picture.asm,MASM 5.1
+0:88d3,picture_expand,src/asm/picture.asm,MASM 5.1
+0:895d,picture_planes_copy,src/asm/picture.asm,MASM 5.1
+0:89c8,text_draw,src/c/text.c,6.0
+0:8aca,text_draw_number,src/c/text.c,6.0
+0:8af4,text_draw_number_right,src/c/text.c,6.0
+0:8b1e,text_draw_number_on_field,src/c/text.c,6.0
+0:8b58,text_draw_number_right_on_field,src/c/text.c,6.0
+0:8b92,text_draw_on_field,src/c/text.c,6.0
+0:8bc9,text_draw_centered_on_field,src/c/text.c,6.0
+0:8c10,text_draw_centered,src/c/text.c,6.0
+0:8c66,text_draw_right,src/c/text.c,6.0
+0:8c84,text_width,src/c/text.c,6.0
+0:8ccb,text_box,src/c/text.c,6.0
+0:8d82,text_draw_letter,src/asm/letter.asm,MASM 5.1
+0:8e8e,sprite_draw,src/asm/sprite.asm,MASM 5.1
+0:924a,sprite_build_mask,src/asm/sprite.asm,MASM 5.1
+0:9288,draw_line,src/asm/line.asm,MASM 5.1
+0:92c3,draw_line,src/asm/line.asm,MASM 5.1
+0:953a,screen_copy_area,src/asm/copyarea.asm,MASM 5.1
+0:95a5,screen_copy_area,src/asm/copyarea.asm,MASM 5.1
+0:965e,copy_tandy_page,src/asm/copyarea.asm,MASM 5.1
+0:9712,palette_color_set,src/asm/mode.asm,MASM 5.1
+0:973f,palette_registers_set,src/asm/mode.asm,MASM 5.1
+0:9757,palette_registers_show,src/asm/mode.asm,MASM 5.1
+0:979e,colors_load,src/asm/mode.asm,MASM 5.1
+0:97c0,video_mode_mcga_keep,src/asm/mode.asm,MASM 5.1
+0:97c8,draw_pixel_line,src/asm/walk.asm,MASM 5.1
+0:97e2,line_walk,src/asm/walk.asm,MASM 5.1
+0:98b2,circle_filled,src/asm/walk.asm,MASM 5.1
+0:98ca,circle_outline,src/asm/walk.asm,MASM 5.1
+0:98e8,circle_walk,src/asm/walk.asm,MASM 5.1
+0:9906,loop of circle_walk,src/asm/walk.asm,MASM 5.1
+0:996a,eight points of circle_walk,src/asm/walk.asm,MASM 5.1
+0:9a31,circle_lines,src/asm/walk.asm,MASM 5.1
+0:9a8e,text_print,src/asm/print.asm,MASM 5.1
+1:b110,options_read,src/c/startup.c,6.0
+1:b1ba,game_prepare,src/c/startup.c,6.0
+1:b386,hidden_screen_reserve,src/c/startup.c,6.0
+1:b3c7,foreign_fleet_man,src/c/startup.c,6.0
+1:b496,manual_question_ask,src/c/opening.c,6.0
+1:b6c4,title_show,src/c/title.c,6.0
+1:b8e7,title_key_poll,src/c/title.c,6.0
+1:b8ff,title_water_set,src/c/title.c,6.0
+1:b92e,title_water_move,src/c/title.c,6.0
+1:b9a0,title_credits_show,src/c/title.c,6.0
+1:b9d1,credits_show,src/c/title.c,6.0
+1:ba03,credit_show,src/c/title.c,6.0
+2:b110,battle_unit_fight,src/c/fight.c,6.0
+2:b349,battle_attack_losses,src/c/fight.c,6.0
+2:b435,battle_apply_losses,src/c/fight.c,6.0
+2:b515,battle_side_lose_courage,src/c/fight.c,6.0
+2:b57c,battle_unit_lose_patience,src/c/patience.c,6.0
+2:b613,battle_unit_charge,src/c/patience.c,6.0
+2:b7ee,battle_unit_morale,src/c/patience.c,6.0
+2:b878,battle_unit_animate,src/c/battledr.c,6.0
+2:b955,battle_unit_set_action,src/c/battledr.c,6.0
+2:b97d,battle_draw_add,src/c/battledr.c,6.0
+2:ba5c,battle_draw_clear,src/c/battledr.c,6.0
+2:ba7f,battle_draw_arrange,src/c/battledr.c,6.0
+2:baa2,battle_draw_units,src/c/battledr.c,6.0
+2:bb7d,battle_draw,src/c/battledr.c,6.0
+2:bbae,battle_draw_background,src/c/battledr.c,6.0
+2:bbc7,battle_pictures_load,src/c/battledr.c,6.0
+2:bd78,battle_pictures_free,src/c/battledr.c,6.0
+2:bd97,battle_draw_sort,src/c/battledr.c,6.0
+2:be6c,battle_prepare,src/c/battlese.c,6.0
+2:c14e,battle_map_block,src/c/battlese.c,6.0
+2:c183,battle_armies_create,src/c/battlese.c,6.0
+2:c322,battle_side_form_up,src/c/battlese.c,6.0
+2:c555,battle_side_give_orders,src/c/battlese.c,6.0
+2:c61c,battle_units_add,src/c/battlese.c,6.0
+2:c745,battle_cell_place,src/c/battlese.c,6.0
+2:c782,battle_cell_from_screen,src/c/battlese.c,6.0
+2:c7e0,battle_cell_to_screen,src/c/battlese.c,6.0
+2:c817,battle_unit_obstacle,src/c/battlese.c,6.0
+2:c8c0,battle_unit_opponent,src/c/battlese.c,6.0
+2:c978,battle_unit_look,src/c/battlese.c,6.0
+2:ca85,battle_unit_put,src/c/battlese.c,6.0
+2:cb6c,battle_unit_lift,src/c/battlese.c,6.0
+2:cc1e,battle_order_towards,src/c/battlese.c,6.0
+2:ccac,battle_unit_turn,src/c/battlese.c,6.0
+2:cdf7,battle_unit_march,src/c/battlese.c,6.0
+2:d042,battle_unit_run_wild,src/c/battlese.c,6.0
+2:d0be,battle_unit_retreat,src/c/battlese.c,6.0
+2:d122,battle_interrupt,src/c/battleor.c,6.0
+2:d1c8,battle_orders_take,src/c/battleor.c,6.0
+2:d30d,battle_unit_near,src/c/battleor.c,6.0
+2:d36a,battle_orders_change,src/c/battleor.c,6.0
+2:d7ac,battle_unit_order_retreat,src/c/battleor.c,6.0
+2:d818,battle_unit_order_charge,src/c/battleor.c,6.0
+2:d8dd,battle_unit_hears_commander,src/c/battleor.c,6.0
+2:d95d,battle_draw_buttons,src/c/battleor.c,6.0
+2:d9a8,battle_command,src/c/battleor.c,6.0
+2:da1f,battle_orders_show,src/c/battleor.c,6.0
+2:da65,battle_draw_orders,src/c/battleor.c,6.0
+2:dbba,battle_draw_voice_range,src/c/battleor.c,6.0
+2:dbef,battle_mark_square,src/c/battleor.c,6.0
+2:dc1b,battle_unit_center,src/c/battleor.c,6.0
+2:dca2,battle_draw_unit_info,src/c/battleor.c,6.0
+2:df54,land_battle_run,src/c/landbatt.c,6.0
+2:e24a,battle_finish,src/c/landbatt.c,6.0
+2:e5e8,battle_is_over,src/c/landbatt.c,6.0
+3:b110,arena_run,src/c/arena.c,6.0
+3:b3bb,arena_choose_fighters,src/c/arena.c,6.0
+3:b4d3,arena_release_candidates,src/c/arena.c,6.0
+3:b50a,arena_choose_gladiator,src/c/arena.c,6.0
+3:b6ac,arena_draw_hall,src/c/arena.c,6.0
+3:b71c,arena_draw_gladiator,src/c/arena.c,6.0
+3:b82e,arena_fight,src/c/gladfght.c,6.0
+3:bb6b,crowd_mood_change,src/c/gladfght.c,6.0
+3:bbf8,fighter_strike,src/c/gladfght.c,6.0
+3:bc7c,arena_choose_move,src/c/gladfght.c,6.0
+3:be1a,arena_finish,src/c/gladfght.c,6.0
+3:c129,gladiator_replace,src/c/gladfght.c,6.0
+3:c179,arena_draw_crowd_mood,src/c/gladfght.c,6.0
+3:c1d4,arena_draw_fighters,src/c/gladfght.c,6.0
+3:c28f,arena_draw_fighter_strength,src/c/gladfght.c,6.0
+3:c2b8,arena_place_fighters,src/c/gladfght.c,6.0
+3:c332,arena_draw_strength,src/c/gladfght.c,6.0
+4:b110,track_marks_scatter,src/c/race.c,6.0
+4:b14c,track_marks_draw,src/c/race.c,6.0
+4:b1c0,race_step,src/c/race.c,6.0
+4:b490,chariot_act,src/c/race.c,6.0
+4:b6fb,wreck_move,src/c/race.c,6.0
+4:b802,chariot_speed_up,src/c/race.c,6.0
+4:b840,chariot_slow_down,src/c/race.c,6.0
+4:b87e,chariot_move_right,src/c/race.c,6.0
+4:b8b6,chariot_move_left,src/c/race.c,6.0
+4:b8ec,chariot_hit,src/c/race.c,6.0
+4:b9a7,chariot_ram_area,src/c/race.c,6.0
+4:b9f9,chariot_ram,src/c/race.c,6.0
+4:ba58,chariot_show_driver,src/c/race.c,6.0
+4:baf5,chariot_scroll,src/c/race.c,6.0
+4:bbdd,chariot_set_type,src/c/race.c,6.0
+4:bc45,race_sprites_load,src/c/race.c,6.0
+4:bcd0,chariot_parts_set,src/c/race.c,6.0
+4:bd24,race_sprites_free,src/c/race.c,6.0
+4:bd3a,sprite_tree_draw,src/c/race.c,6.0
+4:bdd4,ceremony_load,src/c/ceremony.c,6.0
+4:be40,ceremony_play_arrival,src/c/ceremony.c,6.0
+4:bf9a,ceremony_play_victory,src/c/ceremony.c,6.0
+4:c26d,ceremony_draw_chariot,src/c/ceremony.c,6.0
+4:c2c9,ceremony_draw_flame,src/c/ceremony.c,6.0
+4:c2f2,ceremony_free,src/c/ceremony.c,6.0
+4:c30e,race_prepare,src/c/ceremony.c,6.0
+4:c73f,race_cancel,src/c/ceremony.c,6.0
+4:c760,race_cheat,src/c/ceremony.c,6.0
+4:c8be,race_bet_choose,src/c/ceremony.c,6.0
+4:c9e6,race_result_show,src/c/ceremony.c,6.0
+4:cc16,track_map_make,src/c/ceremony.c,6.0
+4:cdfe,race_draw_driver,src/c/ceremony.c,6.0
+4:cefc,player_chariot_steer,src/c/ceremony.c,6.0
+4:d0ba,chariot_race_run,src/c/racerun.c,6.0
+4:d1aa,chariots_take_curves,src/c/racerun.c,6.0
+4:d3c2,race_draw_laps,src/c/chariots.c,6.0
+4:d3f2,race_draw_status,src/c/chariots.c,6.0
+4:d430,race_draw_speed,src/c/chariots.c,6.0
+4:d483,race_draw_speed_mark,src/c/chariots.c,6.0
+4:d4ca,race_draw_stamina,src/c/chariots.c,6.0
+4:d51c,race_draw_wheels,src/c/chariots.c,6.0
+4:d56e,chariot_damage_wheels,src/c/chariots.c,6.0
+4:d5c0,chariot_tire,src/c/chariots.c,6.0
+4:d611,chariot_find_contacts,src/c/chariots.c,6.0
+4:d768,medics_play,src/c/chariots.c,6.0
+4:da5e,track_draw,src/c/chariots.c,6.0
+4:da8a,driver_create,src/c/chariots.c,6.0
+4:daea,drivers_decide,src/c/chariots.c,6.0
+4:dded,driver_attack_right,src/c/chariots.c,6.0
+4:de40,driver_attack_left,src/c/chariots.c,6.0
+4:de94,track_mark_draw,src/asm/mark.asm,MASM 5.1
+4:df88,ending_show,src/c/ending.c,6.0
+4:dfa4,ending_summary_show,src/c/ending.c,6.0
+5:b110,foreign_fleets_fight,src/c/naval.c,6.0
+5:b15a,naval_battle_run,src/c/naval.c,6.0
+5:b633,naval_report_show,src/c/naval.c,6.0
+5:b734,enemy_ship_decide,src/c/naval.c,6.0
+5:b88e,ship_move,src/c/ships.c,6.0
+5:b977,ship_draw,src/c/ships.c,6.0
+5:b9fe,ships_draw,src/c/ships.c,6.0
+5:bb0e,ship_lower_ramp,src/c/boarding.c,6.0
+5:bc12,ships_fight,src/c/boarding.c,6.0
+5:bdd5,boarding_losses,src/c/boarding.c,6.0
+5:be1e,naval_battle_open,src/c/navalopn.c,6.0
+5:be38,naval_battle_reset,src/c/navalopn.c,6.0
+5:bed7,naval_scene_draw,src/c/navalopn.c,6.0
+5:bf79,naval_files_load,src/c/navalopn.c,6.0
+5:c12e,naval_opening_show,src/c/navalopn.c,6.0
+5:c1b5,water_colors_set,src/c/navalopn.c,6.0
+5:c1e4,water_colors_move,src/c/navalopn.c,6.0
+5:c29d,flagship_choose,src/c/navalopn.c,6.0
+5:c33b,naval_pictures_free,src/c/navalopn.c,6.0
+5:c378,naval_sounds_free,src/c/navalopn.c,6.0
+5:c390,naval_keys,src/c/navalkey.c,6.0
+5:c3fd,ship_steer,src/c/navalkey.c,6.0
+5:c44c,ship_change_speed,src/c/navalkey.c,6.0
+5:c502,heading_dx,src/c/heading.c,6.0
+5:c512,heading_dy,src/c/heading.c,6.0
+5:c522,distance_between,src/c/heading.c,6.0
+5:c582,square_root,src/c/heading.c,6.0
+5:c66b,heading_to,src/c/heading.c,6.0
+5:c745,naval_draw_status,src/c/heading.c,6.0
+5:c870,ship_fire_long,src/c/shots.c,6.0
+5:c955,ship_fire_close,src/c/shots.c,6.0
+5:c9cd,close_shot_fly,src/c/shots.c,6.0
+5:cb3b,long_shot_fly,src/c/shots.c,6.0
+5:cc77,missile_move,src/c/shots.c,6.0
+5:cd08,missiles_draw,src/c/shots.c,6.0
+5:cd75,ship_burn,src/c/shots.c,6.0
+5:cdc0,ships_ram,src/c/shots.c,6.0
+5:cea8,ships_touch,src/c/shots.c,6.0
+5:cfa9,ship_update_bounds,src/c/shots.c,6.0
+5:d007,ships_find_rammer,src/c/shots.c,6.0
+5:d09a,ship_contains,src/c/shots.c,6.0
+5:d145,close_shot_hits,src/c/shots.c,6.0
+5:d26c,ships_keep_in_sea,src/c/escape.c,6.0
+5:d367,ship_escapes,src/c/escape.c,6.0
+5:d3b7,ship_correction_y,src/c/escape.c,6.0
+5:d3e9,ship_correction_x,src/c/escape.c,6.0
+5:d41c,ships_separate,src/c/flagship.c,6.0
+5:d636,flagships_sink,src/c/flagship.c,6.0
+5:d8c5,shark_draw,src/c/flagship.c,6.0
+5:d943,ship_hull_on_screen,src/c/flagship.c,6.0
+5:d9a6,ship_outline,src/c/flagship.c,6.0
+5:da7a,naval_battle_round,src/c/navalrnd.c,6.0
+5:dcb8,naval_draw_totals,src/c/navalrnd.c,6.0
+5:dd58,roman_fleet_lose_ships,src/c/navalrnd.c,6.0
+5:de7b,enemy_fleet_lose_ships,src/c/navalrnd.c,6.0
+adlib:03e8,driver_call,src/asm/adlib.asm,MASM 5.1
+adlib:0403,play,src/asm/adlib.asm,MASM 5.1
+adlib:0470,driver_call,src/asm/adlib.asm,MASM 5.1
+adlib:047b,driver_call,src/asm/adlib.asm,MASM 5.1
+adlib:0483,sound_off,src/asm/adlib.asm,MASM 5.1
+adlib:04a9,tick,src/asm/adlib.asm,MASM 5.1
+adlib:073f,set_pitch,src/asm/adlib.asm,MASM 5.1
+adlib:07a3,bend,src/asm/adlib.asm,MASM 5.1
+adlib:07fb,set_instrument,src/asm/adlib.asm,MASM 5.1
+adlib:0903,write_register,src/asm/adlib.asm,MASM 5.1
+adlib:090b,random_number,src/asm/adlib.asm,MASM 5.1
+adlib:0921,write_register,src/asm/adlib.asm,MASM 5.1
+adlib:0929,reset,src/asm/adlib.asm,MASM 5.1
+roland:0094,driver_call,src/asm/roland.asm,MASM 5.1
+roland:00af,play,src/asm/roland.asm,MASM 5.1
+roland:00fe,driver_call,src/asm/roland.asm,MASM 5.1
+roland:0109,driver_call,src/asm/roland.asm,MASM 5.1
+roland:0111,sound_off,src/asm/roland.asm,MASM 5.1
+roland:013d,tick,src/asm/roland.asm,MASM 5.1
+roland:028c,random_number,src/asm/roland.asm,MASM 5.1
+roland:02a2,send_command,src/asm/roland.asm,MASM 5.1
+roland:02c1,reset,src/asm/roland.asm,MASM 5.1
+roland:0315,send,src/asm/roland.asm,MASM 5.1
+roland:0328,send_system_message,src/asm/roland.asm,MASM 5.1
+roland:0364,wait_a_moment,src/asm/roland.asm,MASM 5.1
+speaker:00f3,driver_call,src/asm/speaker.asm,MASM 5.1
+speaker:010e,play,src/asm/speaker.asm,MASM 5.1
+speaker:0166,loudspeaker_off,src/asm/speaker.asm,MASM 5.1
+speaker:0174,driver_call,src/asm/speaker.asm,MASM 5.1
+speaker:017c,loudspeaker_off,src/asm/speaker.asm,MASM 5.1
+speaker:018a,tick,src/asm/speaker.asm,MASM 5.1
+tandy:021d,driver_call,src/asm/tandy.asm,MASM 5.1
+tandy:0238,play,src/asm/tandy.asm,MASM 5.1
+tandy:02ac,silence,src/asm/tandy.asm,MASM 5.1
+tandy:02c4,driver_call,src/asm/tandy.asm,MASM 5.1
+tandy:02cc,sound_off,src/asm/tandy.asm,MASM 5.1
+tandy:02e8,tick,src/asm/tandy.asm,MASM 5.1
+tandy:05ba,set_period_older,src/asm/tandy.asm,MASM 5.1
+tandy:05ce,set_period,src/asm/tandy.asm,MASM 5.1
+tandy:05ec,set_instrument,src/asm/tandy.asm,MASM 5.1
+tandy:0622,bend,src/asm/tandy.asm,MASM 5.1
+tandy:063d,change_volume,src/asm/tandy.asm,MASM 5.1
